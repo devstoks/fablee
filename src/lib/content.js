@@ -171,7 +171,7 @@ export const TEAM = [
     bio: 'Software Developer & Founder',
     photo: '/equipe/matheus.webp',
     links: [
-      { label: 'Instagram', href: 'https://www.instagram.com/theustoks.dev/' },
+      { label: 'Instagram', href: 'https://www.instagram.com/theeus.dev/' },
       { label: 'LinkedIn', href: '' },
       { label: 'Portfólio', href: '' },
     ],
