@@ -29,7 +29,7 @@ export default function Marquee() {
   )
   const items = [...MARQUEE, ...MARQUEE]
   return (
-    <div className="mq" ref={root} aria-label={MARQUEE.join(', ')}>
+    <div className="mq inv tone-rose" ref={root} aria-hidden="true">
       <div className="mq-t" aria-hidden="true">
         {items.map((t, i) => (
           <span key={i}>

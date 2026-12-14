@@ -7,7 +7,9 @@ const LenisCtx = createContext({ current: null })
 export function LenisProvider({ children, paused = false }) {
   const ref = useRef(null)
   const pausedRef = useRef(paused)
-  pausedRef.current = paused
+  useEffect(() => {
+    pausedRef.current = paused
+  }, [paused])
 
   useEffect(() => {
     if (prefersReduced()) return

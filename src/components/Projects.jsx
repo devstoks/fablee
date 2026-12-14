@@ -92,7 +92,7 @@ export default function Projects() {
               </figure>
             ))}
             <figure className="gc">
-              <a href={CONTACT.whatsapp} target="_blank" rel="noreferrer" className="gc-im cta-c">
+              <a href={CONTACT.whatsapp} target="_blank" rel="noopener noreferrer" className="gc-im cta-c" tabIndex={-1}>
                 <Symbol className="cta-sym" />
                 <strong>O próximo pode ser o seu.</strong>
                 <span>Contar minha ideia</span>

@@ -1,11 +1,13 @@
 import { useRef } from 'react'
+import { ArrowRight } from 'lucide-react'
 import { gsap, useGSAP, prefersReduced } from '../lib/gsap'
 import { ABOUT } from '../lib/content'
 import SplitWords from './SplitWords'
+import Kicker from './Kicker'
 
 const TEXT = 'Toda boa ideia tem uma história. A gente constrói o que vem depois.'
 
-export default function About() {
+export default function About({ more = false }) {
   const root = useRef(null)
   useGSAP(
     () => {
@@ -29,6 +31,7 @@ export default function About() {
         </h2>
       </section>
       <section className="about wrap">
+        <Kicker>Sobre a Fablee</Kicker>
         <div className="ab-grid">
           <h2 className="ab-h"><SplitWords text="Quem" /> <span className="serif"><SplitWords text="somos" /></span></h2>
           <div className="ab-p">
@@ -46,6 +49,11 @@ export default function About() {
             </div>
           ))}
         </div>
+        {more && (
+          <p className="more-w">
+            <a className="more" href="/sobre/">Conheça a Fablee <ArrowRight size={18} aria-hidden="true" /></a>
+          </p>
+        )}
       </section>
     </div>
   )

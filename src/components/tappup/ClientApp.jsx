@@ -38,7 +38,7 @@ function Menu() {
           <span key={t} className={i === 0 ? 'on' : ''}><em><I size={20} /></em>{t}</span>
         ))}
       </div>
-      <h5 className="ca-h">Mais vendidos</h5>
+      <div data-h="5" className="ca-h">Mais vendidos</div>
       <div className="ca-best">
         {[['1º', 'Combo Café da manhã', 'R$ 18,00', 'foto-combo'], ['2º', 'Cappuccino', 'R$ 12,00', 'foto-cafe'], ['3º', 'Pão na chapa', 'R$ 8,00', 'foto-pao']].map(([r, n, p, f]) => (
           <div key={n}>
@@ -48,7 +48,7 @@ function Menu() {
           </div>
         ))}
       </div>
-      <h5 className="ca-h">Cafés</h5>
+      <div data-h="5" className="ca-h">Cafés</div>
       <div className="ca-list">
         {[['Cappuccino', 'Expresso, leite vaporizado e canela', 'R$ 12,00', 'foto-cafe'], ['Expresso duplo', 'Grãos especiais da casa', 'R$ 9,00', 'foto-cafe']].map(([n, d, p, f]) => (
           <div key={n}>
@@ -72,7 +72,7 @@ function Inicio() {
       <div className="ca-home">
         <span className="ca-logo big">{STORE.initials}</span>
         <small>{STORE.name}</small>
-        <h3>Boa tarde, Ana</h3>
+        <div data-h="3">Boa tarde, Ana</div>
         <span className="ca-mesa">Mesa 04</span>
         <span className="ca-btn">Ver cardápio <ChevronRight size={18} /></span>
         <div className="ca-short">

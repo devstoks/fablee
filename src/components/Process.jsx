@@ -1,6 +1,7 @@
 import { useRef } from 'react'
 import { gsap, useGSAP, prefersReduced } from '../lib/gsap'
 import { STEPS } from '../lib/content'
+import Kicker from './Kicker'
 
 export default function Process() {
   const root = useRef(null)
@@ -15,9 +16,10 @@ export default function Process() {
     { scope: root }
   )
   return (
-    <section className="process" ref={root}>
+    <section className="process inv" ref={root}>
       <div className="wrap">
-        <p className="mu pr-k">Como trabalhamos</p>
+        <Kicker>Processo</Kicker>
+        <h2 className="pr-k">Como <span className="serif">trabalhamos</span></h2>
         <ol className="st">
           {STEPS.map(([t, d], i) => (
             <li key={t}>

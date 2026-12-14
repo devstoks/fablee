@@ -1,6 +1,7 @@
 import { useRef } from 'react'
 import { gsap, useGSAP, prefersReduced } from '../lib/gsap'
 import { DEVICES } from '../lib/content'
+import Kicker from './Kicker'
 import SplitWords from './SplitWords'
 import { Laptop, Tablet, PhoneDevice, PosDevice } from './tappup/Devices'
 
@@ -39,14 +40,17 @@ export default function Aparelhos() {
   )
 
   return (
-    <section className="ap" ref={root}>
+    <section className="ap inv tone-wine" ref={root}>
       <div className="ap-pin">
         <div className="wrap ap-top">
-          <h2 className="ap-h">
-            <SplitWords text="1 sistema." />
-            <br />
-            <span className="serif"><SplitWords text="Vários aparelhos." /></span>
-          </h2>
+          <div>
+            <Kicker>TappUP · Aparelhos</Kicker>
+            <h2 className="ap-h">
+              <SplitWords text="1 sistema." />
+              <br />
+              <span className="serif"><SplitWords text="Vários aparelhos." /></span>
+            </h2>
+          </div>
           <p className="mu">Computador, tablet, tela da cozinha, celular do cliente e maquininha. Tudo conectado, sem instalar nada.</p>
         </div>
         <div className="dv-stage">
@@ -62,7 +66,7 @@ export default function Aparelhos() {
           <span className="ds-tag t4">Cliente · celular</span>
           <span className="ds-tag t5">Caixa · maquininha</span>
         </div>
-        <p className="ap-cap mu">O pedido feito na mesa aparece na hora em todos os aparelhos.</p>
+        <p className="ap-cap mu">O pedido feito na mesa aparece na hora em todos os aparelhos. Telas ilustrativas com dados fictícios.</p>
       </div>
       <ul className="wrap ap-list">
         {DEVICES.map(([who, dev, t]) => (

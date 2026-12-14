@@ -20,7 +20,7 @@ export default function Dashboard({ toast }) {
         <header className="tu-head">
           <div>
             <small className="tu-mu">Segunda, 14 de dezembro · 15:06</small>
-            <h1>Boa tarde, Marina</h1>
+            <div data-h="1">Boa tarde, Marina</div>
           </div>
           <div className="tu-actions">
             <span className="tu-btn ghost"><Grid2x2 size={17} /> Abrir Salão</span>
@@ -52,7 +52,7 @@ export default function Dashboard({ toast }) {
         <section className="tu-row">
           <div className="tu-card tu-chart">
             <div className="tu-card-h">
-              <h3>Vendas por hora</h3>
+              <div data-h="3">Vendas por hora</div>
               <span className="tu-chip">Hoje</span>
             </div>
             <div className="tu-bars">
@@ -66,7 +66,7 @@ export default function Dashboard({ toast }) {
           </div>
           <div className="tu-card tu-need">
             <div className="tu-card-h">
-              <h3>Precisa de você</h3>
+              <div data-h="3">Precisa de você</div>
               <span className="tu-count">4</span>
             </div>
             {NEED.map(([k, t, s, Icon]) => (

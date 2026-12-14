@@ -1,9 +1,9 @@
 import { useRef } from 'react'
 import { motion, useMotionValue, useSpring, useTransform } from 'motion/react'
 import { gsap, useGSAP, prefersReduced, isFinePointer } from '../lib/gsap'
-import { useScrollTo } from '../lib/lenis'
 import { CONTACT } from '../lib/content'
 import Magnetic from './Magnetic'
+import NewTab from './NewTab'
 
 const WORD = 'Fablee'
 const CAPS = 'MAIS QUE UM NOME.'
@@ -11,7 +11,6 @@ const CAPS = 'MAIS QUE UM NOME.'
 // Hero no espírito do cartão da marca: o nome ao centro, uma linha fina e a frase em caixa alta espaçada.
 export default function Hero({ ready }) {
   const root = useRef(null)
-  const scrollTo = useScrollTo()
   const mx = useMotionValue(0.5)
   const my = useMotionValue(0.4)
   const sx = useSpring(mx, { stiffness: 60, damping: 20 })
@@ -24,14 +23,14 @@ export default function Hero({ ready }) {
       if (prefersReduced()) return
       gsap.set('.hw-l', { yPercent: 110, rotate: 6 })
       gsap.set('.h-line', { scaleX: 0 })
-      gsap.set('.h-caps span', { opacity: 0, y: 12 })
+      gsap.set('.h-caps span[aria-hidden]', { opacity: 0, y: 12 })
       gsap.set('[data-intro]', { opacity: 0, y: 24 })
       if (!ready) return
       gsap
         .timeline({ delay: 0.1 })
         .to('.hw-l', { yPercent: 0, rotate: 0, duration: 1.4, stagger: 0.05, ease: 'expo.out' })
         .to('.h-line', { scaleX: 1, duration: 1.2, ease: 'expo.inOut' }, '-=1')
-        .to('.h-caps span', { opacity: 1, y: 0, duration: 0.8, stagger: 0.025, ease: 'power3.out' }, '-=0.7')
+        .to('.h-caps span[aria-hidden]', { opacity: 1, y: 0, duration: 0.8, stagger: 0.025, ease: 'power3.out' }, '-=0.7')
         .to('[data-intro]', { opacity: 1, y: 0, duration: 1, stagger: 0.08, ease: 'expo.out' }, '-=0.6')
 
       gsap.to('.h-word', { yPercent: 18, scale: 0.92, opacity: 0.25, ease: 'none', scrollTrigger: { trigger: root.current, start: 'top top', end: 'bottom top', scrub: true } })
@@ -65,18 +64,19 @@ export default function Hero({ ready }) {
       </h1>
       <div className="h-sub">
         <i className="h-line" aria-hidden="true" />
-        <p className="h-caps" aria-label={CAPS}>
+        <p className="h-caps">
+          <span className="sr-only">{CAPS}</span>
           {CAPS.split('').map((c, i) => (
             <span key={i} aria-hidden="true">{c === ' ' ? ' ' : c}</span>
           ))}
         </p>
         <p className="lead mu" data-intro>Sistemas, aplicativos e sites sob medida. Do rascunho ao produto no ar.</p>
         <div className="ctas" data-intro>
-          <Magnetic href="#tappup" className="btn" onClick={(e) => { e.preventDefault(); scrollTo('#tappup') }}>
+          <Magnetic href="/projetos/tappup/" className="btn">
             Conhecer o TappUP
           </Magnetic>
-          <Magnetic href={CONTACT.whatsapp} target="_blank" rel="noreferrer" className="btn o">
-            Fale com a gente
+          <Magnetic href={CONTACT.whatsapp} target="_blank" rel="noopener noreferrer" className="btn o">
+            Fale com a gente<NewTab />
           </Magnetic>
         </div>
       </div>

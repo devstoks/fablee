@@ -17,7 +17,7 @@ export default function Salao({ toast, compact }) {
       <main className="tu-main tu-salao">
         <div className="tu-salao-l">
           <header className="tu-head">
-            <h1>Salão</h1>
+            <div data-h="1">Salão</div>
             <div className="tu-legend">
               <span><i className="free" /> Livre 12</span>
               <span><i className="open" /> Aberta 10</span>
@@ -43,7 +43,7 @@ export default function Salao({ toast, compact }) {
         </div>
         <aside className="tu-panel">
           <div className="tu-panel-h">
-            <div><h2>Mesa 01</h2><small className="tu-mu">3 pessoas · há 48 min</small></div>
+            <div><div data-h="2">Mesa 01</div><small className="tu-mu">3 pessoas · há 48 min</small></div>
             <span className="tu-pill pay"><i /> Em pagamento</span>
           </div>
           {[

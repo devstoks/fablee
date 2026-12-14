@@ -8,24 +8,24 @@ export default function Balcao() {
       <main className="tu-main">
         <header className="tu-head">
           <div>
-            <h1>Balcão <span className="tu-live"><Wifi size={14} /> Ao vivo</span></h1>
+            <div data-h="1">Balcão <span className="tu-live"><Wifi size={14} /> Ao vivo</span></div>
             <p className="tu-mu tu-sub">Os pedidos chegam aqui primeiro. Confira e envie: a cozinha só vê o pedido depois que você enviar.</p>
           </div>
           <div className="tu-actions"><span className="tu-ib"><Bell size={18} /></span><span className="tu-ib"><SlidersHorizontal size={18} /></span></div>
         </header>
         <div className="tu-kanban">
           <section className="k1">
-            <h4><i /> No balcão <u>2</u></h4>
+            <div data-h="4"><i /> No balcão <u>2</u></div>
             <Ticket mesa="Mesa 04" sub="Pedido 2346 · Ana" when="agora" items={[['1', 'Combo Café da manhã', 'Creme cheese, expresso'], ['2', 'Cappuccino', 'Sem açúcar']]} send />
             <Ticket mesa="Mesa 12" sub="Pedido 2347 · Rafa" when="1 min" items={[['1', 'Pão na chapa', 'Com manteiga']]} send />
           </section>
           <section className="k2">
-            <h4><i /> Em preparo <u>2</u></h4>
+            <div data-h="4"><i /> Em preparo <u>2</u></div>
             <Ticket mesa="Mesa 07" sub="Pedido 2341 · Bia" when="4 min" items={[['1', 'Tostex de queijo', ''], ['1', 'Suco de laranja', '300 ml']]} prep />
             <Ticket mesa="Mesa 18" sub="Pedido 2343 · Léo" when="6 min" items={[['2', 'Expresso duplo', '']]} prep />
           </section>
           <section className="k3">
-            <h4><i /> Saiu da cozinha <u>1</u></h4>
+            <div data-h="4"><i /> Saiu da cozinha <u>1</u></div>
             <Ticket mesa="Mesa 01" sub="Pedido 2339 · Nicolas" when="pronto" items={[['1', 'Combo Café da manhã', '']]} done />
           </section>
         </div>

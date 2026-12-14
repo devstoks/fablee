@@ -11,13 +11,13 @@ export default function Cozinha({ toast }) {
   return (
     <div className="tu-kds">
       <header>
-        <h1><ChefHat size={26} /> Cozinha</h1>
+        <div data-h="1"><ChefHat size={26} /> Cozinha</div>
         <div><span className="tu-live dark"><i /> Ao vivo</span><span className="tu-mu">15:06</span></div>
       </header>
       <div className="tu-kds-cols">
         {COLS.map(([t, k, list]) => (
           <section key={t} className={k}>
-            <h4>{t} <u>{list.length}</u></h4>
+            <div data-h="4">{t} <u>{list.length}</u></div>
             {list.map(([m, time, items]) => (
               <div className="tu-kt" key={m}>
                 <div className="tu-kt-h"><b>{m}</b><span><Clock size={14} /> {time}</span></div>

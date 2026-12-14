@@ -1,9 +1,11 @@
 import { useRef } from 'react'
+import { ArrowRight } from 'lucide-react'
 import { gsap, useGSAP, prefersReduced } from '../lib/gsap'
 import { CAPABILITIES } from '../lib/content'
 import SplitWords from './SplitWords'
+import Kicker from './Kicker'
 
-export default function Capabilities() {
+export default function Capabilities({ more = false, as: H = 'h2', title = 'O que criamos' }) {
   const root = useRef(null)
   useGSAP(
     () => {
@@ -19,11 +21,15 @@ export default function Capabilities() {
   )
 
   return (
-    <section id="criamos" className="caps" ref={root}>
+    <section id="criamos" className="caps inv" ref={root}>
       <div className="wrap">
+        <Kicker>Soluções</Kicker>
         <div className="sec-h">
-          <h2><SplitWords text="O que criamos" /></h2>
-          <p className="mu">Do primeiro rascunho ao produto no ar. Desenho e desenvolvimento no mesmo time.</p>
+          <H><SplitWords text={title} /></H>
+          <div className="sec-h-r">
+            <p className="mu">Três frentes, do primeiro rascunho à versão que as pessoas usam.</p>
+            {more && <a className="more" href="/solucoes/">Ver soluções <ArrowRight size={18} aria-hidden="true" /></a>}
+          </div>
         </div>
         <ul className="cap-list">
           {CAPABILITIES.map((c) => (

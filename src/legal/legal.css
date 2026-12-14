@@ -1,0 +1,191 @@
+.lg-hdr {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: calc(12 * var(--u));
+  padding: calc(20 * var(--u)) var(--pad);
+  border-bottom: 1px solid var(--ln);
+}
+.lg-hdr a {
+  text-decoration: none;
+}
+.lg-back {
+  border-color: var(--ln) !important;
+}
+.lg {
+  display: grid;
+  grid-template-columns: calc(240 * var(--u)) minmax(0, calc(760 * var(--u)));
+  gap: clamp(calc(32 * var(--u)), 6vw, calc(96 * var(--u)));
+  padding-top: clamp(calc(40 * var(--u)), 6vw, calc(80 * var(--u)));
+  padding-bottom: calc(80 * var(--u));
+}
+.lg-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: sticky;
+  top: calc(24 * var(--u));
+  display: flex;
+  flex-direction: column;
+  gap: calc(4 * var(--u));
+}
+.lg-nav a {
+  display: block;
+  padding: calc(10 * var(--u)) calc(14 * var(--u));
+  border-radius: calc(12 * var(--u));
+  color: var(--mu);
+  text-decoration: none;
+  font-weight: 500;
+}
+.lg-nav a:hover {
+  color: var(--fg);
+}
+.lg-nav a[aria-current='page'] {
+  background: var(--sf);
+  color: var(--fg);
+  font-weight: 600;
+}
+.lg-main h1 {
+  font-size: clamp(calc(40 * var(--u)), 6vw, calc(76 * var(--u)));
+  line-height: 0.98;
+  margin: calc(10 * var(--u)) 0 calc(20 * var(--u));
+}
+.lg-intro {
+  font-size: calc(19 * var(--u));
+  line-height: 1.5;
+}
+.lg-date {
+  font-size: calc(14 * var(--u));
+}
+.lg-warn {
+  margin-bottom: calc(24 * var(--u));
+  padding: calc(12 * var(--u)) calc(16 * var(--u));
+  border-radius: calc(14 * var(--u));
+  border: 1px solid var(--ac);
+  color: var(--ac);
+  font-size: calc(14.5 * var(--u));
+  font-weight: 600;
+}
+.lg-toc {
+  margin: calc(32 * var(--u)) 0 calc(8 * var(--u));
+  padding: calc(20 * var(--u)) calc(24 * var(--u));
+  border: 1px solid var(--ln);
+  border-radius: calc(20 * var(--u));
+}
+.lg-toc p {
+  font-size: calc(13 * var(--u));
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: calc(10 * var(--u));
+}
+.lg-toc ol {
+  margin: 0;
+  padding-left: calc(20 * var(--u));
+  columns: 2;
+  column-gap: calc(32 * var(--u));
+}
+.lg-toc li {
+  padding: calc(3 * var(--u)) 0;
+  break-inside: avoid;
+}
+.lg-toc a {
+  color: var(--fg);
+  text-underline-offset: calc(3 * var(--u));
+}
+.lg-main section {
+  padding-top: calc(40 * var(--u));
+  scroll-margin-top: calc(20 * var(--u));
+}
+.lg-main h2 {
+  font-size: clamp(calc(24 * var(--u)), 2.4vw, calc(32 * var(--u)));
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  margin-bottom: calc(14 * var(--u));
+}
+.lg-main h2 .mu {
+  font-size: 0.6em;
+  margin-right: calc(6 * var(--u));
+  vertical-align: middle;
+}
+.lg-main h3 {
+  margin: calc(20 * var(--u)) 0 calc(6 * var(--u));
+  font-size: calc(17 * var(--u));
+}
+.lg-main p,
+.lg-main li {
+  font-size: calc(16.5 * var(--u));
+  line-height: 1.65;
+  color: color-mix(in srgb, var(--fg) 86%, var(--bg));
+}
+.lg-main p + p {
+  margin-top: calc(12 * var(--u));
+}
+.lg-main ul {
+  margin: calc(10 * var(--u)) 0;
+  padding-left: calc(22 * var(--u));
+  display: flex;
+  flex-direction: column;
+  gap: calc(6 * var(--u));
+}
+.lg-main a {
+  color: var(--fg);
+  text-underline-offset: calc(3 * var(--u));
+}
+.lg-table {
+  overflow-x: auto;
+  margin: calc(14 * var(--u)) 0;
+  border: 1px solid var(--ln);
+  border-radius: calc(16 * var(--u));
+}
+.lg-table table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: calc(560 * var(--u));
+  font-size: calc(15 * var(--u));
+}
+.lg-table th,
+.lg-table td {
+  text-align: left;
+  padding: calc(12 * var(--u)) calc(14 * var(--u));
+  border-bottom: 1px solid var(--ln);
+  vertical-align: top;
+}
+.lg-table tr:last-child td {
+  border-bottom: 0;
+}
+.lg-table th {
+  font-weight: 600;
+  background: var(--sf);
+}
+.lg-btn {
+  min-height: calc(48 * var(--u));
+}
+.lg-ftr {
+  padding-bottom: calc(48 * var(--u));
+}
+@media (max-width: 899px) {
+  .lg {
+    grid-template-columns: 1fr;
+  }
+  .lg-nav ul {
+    position: static;
+    flex-direction: row;
+    overflow-x: auto;
+    gap: calc(6 * var(--u));
+    padding-bottom: calc(6 * var(--u));
+  }
+  .lg-nav li {
+    flex: none;
+  }
+  .lg-nav a {
+    white-space: nowrap;
+    border: 1px solid var(--ln);
+    border-radius: calc(999 * var(--u));
+  }
+  .lg-toc ol {
+    columns: 1;
+  }
+  .lg-intro {
+    font-size: calc(17 * var(--u));
+  }
+}

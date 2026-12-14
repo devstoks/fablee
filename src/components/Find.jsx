@@ -13,6 +13,8 @@ function Instagram({ size = 22, strokeWidth = 1.8 }) {
 import { gsap, useGSAP, prefersReduced } from '../lib/gsap'
 import { CONTACT } from '../lib/content'
 import SplitWords from './SplitWords'
+import Kicker from './Kicker'
+import NewTab from './NewTab'
 
 const LINKS = [
   { href: CONTACT.instagram, Icon: Instagram, name: 'Instagram', handle: CONTACT.instagramHandle, text: 'Bastidores, projetos e lançamentos.' },
@@ -38,18 +40,20 @@ export default function Find() {
   return (
     <section id="encontrar" className="fd" ref={root}>
       <div className="wrap">
+        <Kicker>Redes</Kicker>
         <div className="sec-h">
           <h2 className="fd-h"><SplitWords text="Onde nos" /> <span className="serif"><SplitWords text="encontrar" /></span></h2>
-          <p className="mu">Siga, chame ou veja todos os links. A gente responde rápido.</p>
+          <p className="mu">Siga, chame ou veja todos os nossos links.</p>
         </div>
         <ul className="fd-list">
           {LINKS.map(({ href, Icon, name, handle, text }) => (
             <li key={name}>
-              <a className="fd-row" href={href} target="_blank" rel="noreferrer">
-                <span className="fd-ic"><Icon size={22} strokeWidth={1.8} /></span>
+              <a className="fd-row" href={href} target="_blank" rel="noopener noreferrer">
+                <span className="fd-ic" aria-hidden="true"><Icon size={22} strokeWidth={1.8} /></span>
                 <span className="fd-name"><span>{name}</span></span>
                 <span className="fd-meta"><b>{handle}</b><small className="mu">{text}</small></span>
-                <span className="fd-go"><ArrowUpRight size={24} /></span>
+                <span className="fd-go" aria-hidden="true"><ArrowUpRight size={24} /></span>
+                <NewTab />
               </a>
             </li>
           ))}
