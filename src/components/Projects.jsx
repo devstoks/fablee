@@ -1,6 +1,6 @@
 import { useRef } from 'react'
 import { gsap, useGSAP, prefersReduced } from '../lib/gsap'
-import { CONTACT, TAPPUP_SCREENS } from '../lib/content'
+import { TAPPUP_SCREENS } from '../lib/content'
 import { PhoneDevice, SystemScreen } from './tappup/Devices'
 import Symbol from './Symbol'
 
@@ -92,7 +92,7 @@ export default function Projects() {
               </figure>
             ))}
             <figure className="gc">
-              <a href={CONTACT.whatsapp} target="_blank" rel="noopener noreferrer" className="gc-im cta-c" tabIndex={-1}>
+              <a href="/comecar/" className="gc-im cta-c" tabIndex={-1}>
                 <Symbol className="cta-sym" />
                 <strong>O próximo pode ser o seu.</strong>
                 <span>Contar minha ideia</span>

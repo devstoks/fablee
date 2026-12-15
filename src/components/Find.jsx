@@ -18,7 +18,7 @@ import NewTab from './NewTab'
 
 const LINKS = [
   { href: CONTACT.instagram, Icon: Instagram, name: 'Instagram', handle: CONTACT.instagramHandle, text: 'Bastidores, projetos e lançamentos.' },
-  { href: CONTACT.whatsapp, Icon: MessageCircle, name: 'WhatsApp', handle: 'Fale com a gente', text: 'O caminho mais rápido para começar um projeto.' },
+  { href: '/comecar/', internal: true, Icon: MessageCircle, name: 'WhatsApp', handle: 'Fale com a gente', text: '5 perguntas rápidas e a conversa já começa completa.' },
   { href: CONTACT.linktree, Icon: Link2, name: 'Linktree', handle: 'linktr.ee/fablee.co', text: 'Todos os nossos links num lugar só.' },
 ]
 
@@ -46,14 +46,14 @@ export default function Find() {
           <p className="mu">Siga, chame ou veja todos os nossos links.</p>
         </div>
         <ul className="fd-list">
-          {LINKS.map(({ href, Icon, name, handle, text }) => (
+          {LINKS.map(({ href, internal, Icon, name, handle, text }) => (
             <li key={name}>
-              <a className="fd-row" href={href} target="_blank" rel="noopener noreferrer">
+              <a className="fd-row" href={href} {...(internal ? {} : { target: '_blank', rel: 'noopener noreferrer' })}>
                 <span className="fd-ic" aria-hidden="true"><Icon size={22} strokeWidth={1.8} /></span>
                 <span className="fd-name"><span>{name}</span></span>
                 <span className="fd-meta"><b>{handle}</b><small className="mu">{text}</small></span>
                 <span className="fd-go" aria-hidden="true"><ArrowUpRight size={24} /></span>
-                <NewTab />
+                {!internal && <NewTab />}
               </a>
             </li>
           ))}

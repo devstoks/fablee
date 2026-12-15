@@ -29,7 +29,7 @@ export default function Footer() {
         <div className="ftr-social">
           <a href={CONTACT.instagram} target="_blank" rel="noopener noreferrer">Instagram<NewTab /></a>
           <a href={CONTACT.linktree} target="_blank" rel="noopener noreferrer">Linktree<NewTab /></a>
-          <a href={CONTACT.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp<NewTab /></a>
+          <a href="/comecar/">WhatsApp</a>
         </div>
       </div>
       <div className="big" aria-hidden="true">

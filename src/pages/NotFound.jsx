@@ -13,7 +13,7 @@ export default function NotFound() {
         <div className="ctas ph-ctas">
           <a className="btn" href="/">Ir para o início</a>
           <a className="btn o" href="/projetos/tappup/">Conhecer o TappUP</a>
-          <a className="btn o" href="/contato/">Fale com a gente</a>
+          <a className="btn o" href="/comecar/">Fale com a gente</a>
         </div>
       </PageHero>
     </Shell>

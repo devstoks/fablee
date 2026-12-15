@@ -27,17 +27,17 @@ export default function Contact() {
           <br />
           <span className="serif"><SplitWords text="Vamos tirar do papel." /></span>
         </h2>
-        <p className="mu" data-up>Conte o que você quer criar. Respondemos com os próximos passos.</p>
+        <p className="mu" data-up>Conte o que você quer criar em 5 perguntas rápidas. No fim, abrimos o WhatsApp com tudo pronto.</p>
         <div className="ctas" data-up>
-          <Magnetic href={CONTACT.whatsapp} target="_blank" rel="noopener noreferrer" className="btn">
-            Chamar no WhatsApp<NewTab />
+          <Magnetic href="/comecar/" className="btn">
+            Chamar no WhatsApp
           </Magnetic>
           <Magnetic href={CONTACT.instagram} target="_blank" rel="noopener noreferrer" className="btn o">
             {CONTACT.instagramHandle}<NewTab />
           </Magnetic>
         </div>
         <a className="ct-start" href="/comecar/" data-up>
-          <span className="ct-start-k">Prefere contar por aqui?</span>
+          <span className="ct-start-k">Antes de chamar</span>
           <span className="ct-start-t">Responda 5 perguntas rápidas <span className="serif">sobre a sua ideia</span></span>
           <span className="ct-start-b">Começar <ArrowRight size={18} aria-hidden="true" /></span>
         </a>

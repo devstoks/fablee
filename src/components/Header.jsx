@@ -83,7 +83,7 @@ export default function Header({ page = 'home', intro = false, ready, theme, onT
             <i className="theme-dot" aria-hidden="true" />
             <span>{theme === 'light' ? 'Versão preta' : 'Versão branca'}</span>
           </button>
-          <a href="/contato/" className="pill hide-s" aria-current={page === 'contato' ? 'page' : undefined}>Fale com a gente</a>
+          <a href="/comecar/" className="pill hide-s">Fale com a gente</a>
           <button
             ref={btn}
             className="pill menu-btn"
@@ -138,7 +138,7 @@ export default function Header({ page = 'home', intro = false, ready, theme, onT
                 <span>{theme === 'light' ? 'Versão preta' : 'Versão branca'}</span>
               </button>
               <div className="menu-links">
-                <a href={CONTACT.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp<span className="sr-only"> (abre em nova aba)</span></a>
+                <a href="/comecar/">WhatsApp</a>
                 <a href={CONTACT.instagram} target="_blank" rel="noopener noreferrer">Instagram<span className="sr-only"> (abre em nova aba)</span></a>
               </div>
             </motion.div>

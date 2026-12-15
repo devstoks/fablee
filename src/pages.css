@@ -867,3 +867,7 @@
   .wz-done .wz-nav .btn { flex-basis: 100%; }
   .wz-main { align-items: start; }
 }
+.cta-b-note {
+  margin-top: calc(-6 * var(--u));
+  font-size: calc(14 * var(--u));
+}

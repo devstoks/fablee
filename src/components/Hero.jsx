@@ -1,9 +1,7 @@
 import { useRef } from 'react'
 import { motion, useMotionValue, useSpring, useTransform } from 'motion/react'
 import { gsap, useGSAP, prefersReduced, isFinePointer } from '../lib/gsap'
-import { CONTACT } from '../lib/content'
 import Magnetic from './Magnetic'
-import NewTab from './NewTab'
 
 const WORD = 'Fablee'
 const CAPS = 'MAIS QUE UM NOME.'
@@ -75,8 +73,8 @@ export default function Hero({ ready }) {
           <Magnetic href="/projetos/tappup/" className="btn">
             Conhecer o TappUP
           </Magnetic>
-          <Magnetic href={CONTACT.whatsapp} target="_blank" rel="noopener noreferrer" className="btn o">
-            Fale com a gente<NewTab />
+          <Magnetic href="/comecar/" className="btn o">
+            Fale com a gente
           </Magnetic>
         </div>
       </div>

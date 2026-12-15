@@ -10,7 +10,7 @@ export default function Contato() {
         page="contato"
         title="Fale com a"
         accent="Fablee"
-        lead="Conte o que você quer criar pelo WhatsApp, pelo Instagram ou pelo formulário abaixo. Respondemos com os próximos passos."
+        lead="Responda 5 perguntas rápidas sobre a sua ideia e a conversa no WhatsApp já começa completa. Respondemos com os próximos passos."
       />
       <Contact />
       <Find />

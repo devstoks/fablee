@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
-import { CONTACT } from '../lib/content'
 
 // Barra fixa no celular: aparece depois do topo e some na seção de contato.
 export default function MobileCta() {
@@ -20,9 +19,7 @@ export default function MobileCta() {
       {show && (
         <motion.a
           className="mcta"
-          href={CONTACT.whatsapp}
-          target="_blank"
-          rel="noopener noreferrer"
+          href="/comecar/"
           initial={{ y: 120, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           exit={{ y: 120, opacity: 0 }}
@@ -31,7 +28,6 @@ export default function MobileCta() {
         >
           <span>Tem uma ideia?</span>
           <b>Fale com a gente</b>
-          <span className="sr-only"> pelo WhatsApp (abre em nova aba)</span>
         </motion.a>
       )}
     </AnimatePresence>
